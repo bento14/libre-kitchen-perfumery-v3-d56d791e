@@ -11,7 +11,7 @@ notes (lavender, mandarin, blackcurrant, petitgrain, orange
 blossom, jasmine, musk, vanilla, cedar, ambergris). Inspired-by
 only: not the proprietary formula, no trademark claim.
 
-`main.py` writes the recipe (776 characters, within the
+`main.py` writes the recipe (783 characters, within the
 800-character gate) to `/output/entry.txt`:
 
 ```sh
