@@ -15,7 +15,7 @@ ENTRY = """Libre-inspired kitchen perfume - original blend, not the brand formul
 Top (1.4g): mandarin 0.5g, blackcurrant 0.2g, petitgrain 0.3g, lavender 0.4g.
 Heart (1.7g): lavender 0.8g, orange blossom 0.6g, jasmine 0.3g.
 Base (1.4g): musk 0.6g, vanilla 0.4g, cedar 0.2g, ambergris 0.2g.
-Oils 4.5g (15%). Weigh base, then heart, then top into a dark spray bottle, taring after each. Add perfumer's alcohol 25.5g (30.0g total), cap, shake 30 seconds, label/date.
+Oils 4.5g (15%). Weigh base, then heart, then top into a dark spray bottle, pressing tare after each. Add perfumer's alcohol 25.5g (30.0g total), cap, shake 30 seconds, label/date.
 Macerate 14 days cool and dark, shaking daily for 7 days, then rest; use after day 14.
 Patch test: spray inner forearm once, wait 24 hours; do not use if red or itchy. Flammable: keep from flame, eyes, broken skin.
 """
